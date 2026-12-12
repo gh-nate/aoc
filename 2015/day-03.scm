@@ -4,7 +4,6 @@
 (import
   (chicken io)
   (chicken process-context)
-  (chicken string)
   (scheme base)
   (scheme process-context))
 
